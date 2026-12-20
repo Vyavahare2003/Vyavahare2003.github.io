@@ -1,4 +1,4 @@
-# Aditya Vyavahare — Futuristic Cobalt Portfolio (Version 4.0)
+# Aditya Vyavahare — Futuristic Portfolio 
 
 Responsive portfolio for a broad graduate technology profile spanning software engineering, AI / machine learning and application / full-stack development. White and cobalt-blue design with navy technology visuals.
 
@@ -18,11 +18,4 @@ Responsive portfolio for a broad graduate technology profile spanning software e
 - LinkedIn: https://www.linkedin.com/in/aditya-vyavahare-87301124a
 - GitHub: https://github.com/Vyavahare2003
 
-## Before publishing
-- Confirm all contact details and CV are current.
-- Add genuine project screenshots, repository links and demos when ready. Project artwork is illustrative, not a screenshot of the actual applications.
-- Keep the `assets` folder alongside the HTML, CSS and JavaScript files.
-- Full-stack is presented as an opportunity direction and application-development interest, not as a claim of extensive professional full-stack employment.
 
-## Publish
-Deploy the folder as a static site with GitHub Pages, Netlify or Vercel.
